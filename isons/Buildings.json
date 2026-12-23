@@ -1,0 +1,443 @@
+[
+  {
+    "name": "Собор Святого Ипатия",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Temple",
+    "cost": 120,
+    "faith": 4,
+    "culture": 2,
+    "happiness": 1,
+    "requiredTech": "Philosophy",
+    "uniques": [
+      "+2 Faith for every 3 followers of the majority religion",
+      "+10% Strength for all military units",
+      "+15% Production when at war",
+      "Free Great Prophet appears",
+      "+20% Strength for cities"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Собор Святого Ипатия — величайший храм Империума, посвящённый Императору Человечества."
+      }
+    ]
+  },
+  {
+    "name": "Цитадель Космодесанта",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Castle",
+    "cost": 200,
+    "culture": 2,
+    "cityStrength": 10,
+    "requiredTech": "Chivalry",
+    "uniques": [
+      "+15% Strength for all military units",
+      "New [Melee] units start with +5 Experience",
+      "+20% Production when building [Military] units",
+      "All newly-trained [Melee] units in this city receive the [Drill I] promotion",
+      "+10% Strength for cities"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Цитадель Космодесанта — укреплённая крепость ордена Астартес."
+      }
+    ]
+  },
+  {
+    "name": "Мануфактум",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Mint",
+    "cost": 150,
+    "production": 4,
+    "gold": 2,
+    "requiredTech": "Currency",
+    "uniques": [
+      "+2 Production from [Mine] tiles",
+      "+2 Production from [Quarry] tiles",
+      "+15% Production when building [All] units",
+      "+10% Production when building [All] buildings",
+      "+1 Gold from [Mine] tiles"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Мануфактум — гигантская фабрика Империума."
+      }
+    ]
+  },
+  {
+    "name": "Алтарь Тёмных Богов",
+    "uniqueTo": "Орды Хаоса",
+    "replaces": "Temple",
+    "cost": 100,
+    "faith": 5,
+    "culture": -1,
+    "happiness": -2,
+    "requiredTech": "Philosophy",
+    "uniques": [
+      "+3 Faith for every 3 followers of the majority religion",
+      "+20% Strength for all military units",
+      "Units gain double experience from combat",
+      "+30% Gold from pillaging",
+      "Free Great General appears"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Алтарь Тёмных Богов — место, где реальность истончается."
+      }
+    ]
+  },
+  {
+    "name": "Цитадель Легиона",
+    "uniqueTo": "Орды Хаоса",
+    "replaces": "Castle",
+    "cost": 180,
+    "cityStrength": 12,
+    "requiredTech": "Chivalry",
+    "uniques": [
+      "+25% Strength for all military units",
+      "New [Military] units start with +10 Experience",
+      "+30% Gold from pillaging",
+      "+15% Strength when attacking"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Цитадель Легиона — укреплённая база предателей."
+      }
+    ]
+  },
+  {
+    "name": "Яма Душ",
+    "uniqueTo": "Орды Хаоса",
+    "replaces": "Courthouse",
+    "cost": 120,
+    "faith": 3,
+    "culture": 1,
+    "requiredTech": "Mathematics",
+    "uniques": [
+      "Remove extra unhappiness from annexed cities",
+      "+20% Strength for all military units",
+      "+15% Production when at war",
+      "Can only be built in annexed cities",
+      "+10% Strength vs Cities"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Яма Душ — место, где пленники приносятся в жертву Тёмным Богам."
+      }
+    ]
+  },
+  {
+    "name": "Кузня Босса",
+    "uniqueTo": "Орки",
+    "replaces": "Workshop",
+    "cost": 80,
+    "production": 3,
+    "gold": 1,
+    "requiredTech": "Metal Casting",
+    "uniques": [
+      "+2 Production for every 2 population",
+      "-30% Gold cost of building [Melee] units",
+      "-30% Gold cost of building [Ranged] units",
+      "+50% Production when at war",
+      "Free [Warrior] appears when built",
+      "+20% Strength for all military units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Кузня Босса — гигантская мастерская, где орки создают своё оружие."
+      }
+    ]
+  },
+  {
+    "name": "Логово Сквиггов",
+    "uniqueTo": "Орки",
+    "replaces": "Stable",
+    "cost": 100,
+    "production": 2,
+    "food": 1,
+    "requiredTech": "Trapping",
+    "uniques": [
+      "+15% Production when building [Mounted] units",
+      "New [Mounted] units start with +5 Experience",
+      "+1 Movement for [Mounted] units",
+      "+10% Strength for [Mounted] units",
+      "+1 Production from [Pasture] tiles"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Логово Сквиггов — место, где орки разводят своих боевых зверей."
+      }
+    ]
+  },
+  {
+    "name": "Завод Мегаславы",
+    "uniqueTo": "Орки",
+    "replaces": "Mint",
+    "cost": 130,
+    "gold": 4,
+    "production": 2,
+    "requiredTech": "Currency",
+    "uniques": [
+      "+2 Gold from [Mine] tiles",
+      "+2 Gold from [Quarry] tiles",
+      "+20% Gold from trade routes",
+      "+15% Production when building [Siege] units",
+      "+10% Strength for [Siege] units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Завод Мегаславы — гигантская фабрика, где орки производят свои самые большие пушки."
+      }
+    ]
+  },
+  {
+    "name": "Гробница Фараона",
+    "uniqueTo": "Некроны",
+    "replaces": "Library",
+    "cost": 150,
+    "science": 5,
+    "culture": 2,
+    "requiredTech": "Writing",
+    "uniques": [
+      "+3 Science for every 3 population",
+      "-25% Science cost of researching new technologies",
+      "Unit will heal 15 HP per turn in this city",
+      "+30% Strength in [Desert] tiles",
+      "Free Great Scientist appears"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Гробница Фараона — древнее хранилище знаний некронов."
+      }
+    ]
+  },
+  {
+    "name": "Монолит Пробуждения",
+    "uniqueTo": "Некроны",
+    "replaces": "Castle",
+    "cost": 220,
+    "cityStrength": 15,
+    "science": 3,
+    "requiredTech": "Chivalry",
+    "uniques": [
+      "+25% Strength for cities",
+      "Unit will heal 20 HP per turn in this city",
+      "+20% Strength in [Desert] tiles",
+      "New [Military] units start with +5 Experience",
+      "-15% Science cost of researching new technologies"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Монолит Пробуждения — гигантская летающая крепость некронов."
+      }
+    ]
+  },
+  {
+    "name": "Пилон-резонатор",
+    "uniqueTo": "Некроны",
+    "replaces": "Garden",
+    "cost": 140,
+    "culture": 4,
+    "science": 2,
+    "requiredTech": "Theology",
+    "uniques": [
+      "+2 Culture for every 2 population",
+      "+15% Culture from all buildings",
+      "-10% Science cost of researching new technologies",
+      "+20% Strength in [Desert] tiles",
+      "Unit will heal 10 HP per turn in this city"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Пилон-резонатор — древнее устройство некронов."
+      }
+    ]
+  },
+  {
+    "name": "Центр Координации",
+    "uniqueTo": "Тау",
+    "replaces": "Observatory",
+    "cost": 130,
+    "science": 4,
+    "gold": 2,
+    "happiness": 1,
+    "requiredTech": "Astronomy",
+    "uniques": [
+      "+2 Science for every 2 population",
+      "+20% Strength for ranged units",
+      "+15% Happiness from all buildings",
+      "+25% Gold from trade routes",
+      "New units start with +1 Experience",
+      "+10% Science in cities with 3+ population"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Центр Координации — высокотехнологичный командный пункт Тау."
+      }
+    ]
+  },
+  {
+    "name": "Купол Кее'рала",
+    "uniqueTo": "Тау",
+    "replaces": "Garden",
+    "cost": 120,
+    "culture": 3,
+    "happiness": 2,
+    "requiredTech": "Theology",
+    "uniques": [
+      "+2 Culture for every 2 population",
+      "+15% Happiness from all buildings",
+      "+20% Strength for ranged units",
+      "New units start with +1 Experience"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Купол Кее'рала — священный храм Тау."
+      }
+    ]
+  },
+  {
+    "name": "Рельсотронная батарея",
+    "uniqueTo": "Тау",
+    "replaces": "Armory",
+    "cost": 160,
+    "production": 3,
+    "science": 2,
+    "requiredTech": "Steel",
+    "uniques": [
+      "+20% Strength for ranged units",
+      "New [Ranged] units start with +10 Experience",
+      "+15% Production when building [Ranged] units",
+      "+10% Strength vs Armored units",
+      "+1 Production from [Mine] tiles"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Рельсотронная батарея — оборонительная позиция Тау."
+      }
+    ]
+  },
+  {
+    "name": "Храм Иsha",
+    "uniqueTo": "Эльдары",
+    "replaces": "Temple",
+    "cost": 140,
+    "faith": 3,
+    "culture": 4,
+    "happiness": 2,
+    "requiredTech": "Philosophy",
+    "uniques": [
+      "+2 Faith for every 3 followers of the majority religion",
+      "+30% Strength for all military units",
+      "+25% Culture from Wonders",
+      "Unit will heal 10 HP per turn in this city",
+      "+15% Gold from trade routes"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Храм Иsha — священное место эльдаров."
+      }
+    ]
+  },
+  {
+    "name": "Камнемост",
+    "uniqueTo": "Эльдары",
+    "replaces": "Garden",
+    "cost": 130,
+    "culture": 5,
+    "faith": 2,
+    "requiredTech": "Theology",
+    "uniques": [
+      "+3 Culture for every 2 population",
+      "+20% Culture from all buildings",
+      "+15% Strength for all military units",
+      "Unit will heal 10 HP per turn in this city"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Камнемост — древний храм эльдаров."
+      }
+    ]
+  },
+  {
+    "name": "Путь Мёртвых",
+    "uniqueTo": "Эльдары",
+    "replaces": "Mint",
+    "cost": 150,
+    "gold": 3,
+    "culture": 2,
+    "requiredTech": "Currency",
+    "uniques": [
+      "+20% Gold from trade routes",
+      "+15% Culture from all buildings",
+      "+10% Strength for all military units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Путь Мёртвых — межизмерный тоннель эльдаров."
+      }
+    ]
+  },
+  {
+    "name": "Улей-улей",
+    "uniqueTo": "Тираниды",
+    "replaces": "Granary",
+    "cost": 60,
+    "food": 4,
+    "production": 2,
+    "requiredTech": "Pottery",
+    "uniques": [
+      "+3 Food for every 2 population",
+      "+25% Food from [Farm] tiles",
+      "+25% Food from [Fishing Boats] tiles",
+      "+25% Strength vs Cities",
+      "Unit will heal 10 HP per turn in this city"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Улей-улей — биологическая структура тиранидов."
+      }
+    ]
+  },
+  {
+    "name": "Узел Синапсов",
+    "uniqueTo": "Тираниды",
+    "replaces": "Armory",
+    "cost": 140,
+    "production": 3,
+    "food": 2,
+    "requiredTech": "Steel",
+    "uniques": [
+      "+20% Strength for all military units",
+      "New [Military] units start with +10 Experience",
+      "+15% Production when building [Military] units",
+      "Unit will heal 15 HP per turn in this city",
+      "+10% Strength vs Wounded units"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Узел Синапсов — биологический командный центр тиранидов."
+      }
+    ]
+  },
+  {
+    "name": "Споровая Лощина",
+    "uniqueTo": "Тираниды",
+    "replaces": "Stable",
+    "cost": 110,
+    "food": 3,
+    "production": 2,
+    "requiredTech": "Trapping",
+    "uniques": [
+      "+15% Production when building [Mounted] units",
+      "New [Mounted] units start with +5 Experience",
+      "+1 Movement for [Mounted] units",
+      "+10% Strength for [Mounted] units",
+      "+1 Food from [Pasture] tiles"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Споровая Лощина — биологическая структура, где тираниды выращивают быстрых хищников."
+      }
+    ]
+  }
+]
