@@ -12,14 +12,9 @@
       "+2 Faith for every 3 followers of the majority religion",
       "+10% Strength for all military units",
       "+15% Production when at war",
-      "Free Great Prophet appears",
       "+20% Strength for cities"
     ],
-    "civilopediaText": [
-      {
-        "text": "Собор Святого Ипатия — величайший храм Империума, посвящённый Императору Человечества."
-      }
-    ]
+    "civilopediaText": [{"text": "Собор Святого Ипатия — величайший храм Империума, посвящённый Императору Человечества."}]
   },
   {
     "name": "Цитадель Космодесанта",
@@ -33,14 +28,9 @@
       "+15% Strength for all military units",
       "New [Melee] units start with +5 Experience",
       "+20% Production when building [Military] units",
-      "All newly-trained [Melee] units in this city receive the [Drill I] promotion",
       "+10% Strength for cities"
     ],
-    "civilopediaText": [
-      {
-        "text": "Цитадель Космодесанта — укреплённая крепость ордена Астартес."
-      }
-    ]
+    "civilopediaText": [{"text": "Цитадель Космодесанта — укреплённая крепость ордена Астартес."}]
   },
   {
     "name": "Мануфактум",
@@ -53,14 +43,60 @@
     "uniques": [
       "+2 Production from [Mine] tiles",
       "+2 Production from [Quarry] tiles",
-      "+15% Production when building [All] units",
-      "+10% Production when building [All] buildings",
+      "+15% Production when building [Military] units",
       "+1 Gold from [Mine] tiles"
     ],
+    "civilopediaText": [{"text": "Мануфактум — гигантская фабрика Империума."}]
+  },
+  {
+    "name": "Золотой Трон Императора",
+    "uniqueTo": "Империум Человечества",
+    "buildingType": "National Wonder",
+    "cost": 500,
+    "faith": 10,
+    "culture": 5,
+    "happiness": 5,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Собор Святого Ипатия",
+    "uniques": [
+      "+30% Strength for all military units",
+      "New [All] units start with +15 Experience",
+      "+50% Production when building [Military] units",
+      "Free Great Prophet appears",
+      "Free Great General appears",
+      "+50% Faith from all buildings",
+      "+25% Science from all buildings",
+      "Unit will heal 30 HP per turn in this city",
+      "+40% Strength for cities"
+    ],
+    "quote": "«Император защищает. Император направляет. Император — свет во тьме.»",
     "civilopediaText": [
-      {
-        "text": "Мануфактум — гигантская фабрика Империума."
-      }
+      {"text": "Золотой Трон Императора — священная реликвия Терры, источник псионической мощи Императора. Его аура благословляет всех воинов Империума, даруя им несгибаемую волю и божественную защиту."},
+      {"text": "Юниты, рождённые в городе с Золотым Троном, получают опыт ветеранов с первого дня. Это сердце духовной и военной мощи Империума."}
+    ]
+  },
+  {
+    "name": "Стены Рогала Дорна",
+    "uniqueTo": "Империум Человечества",
+    "buildingType": "National Wonder",
+    "cost": 450,
+    "cityStrength": 25,
+    "cityHealth": 50,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Цитадель Космодесанта",
+    "uniques": [
+      "+50% Strength for all military units when defending in friendly territory",
+      "+30% Strength for cities",
+      "Unit will heal 50 HP per turn in this city",
+      "+40% Production when building [Military] units",
+      "New [All] units start with +10 Experience",
+      "+25% Strength for all military units",
+      "Cannot be captured by enemies"
+    ],
+    "quote": "«Стены не падают. Стены стоят вечно. Я — Рогал Дорн, и я клянусь: ни один враг не пройдёт.»",
+    "civilopediaText": [
+      {"text": "Стены Рогала Дорна — легендарные укрепления, названные в честь Примарха Имперских Кулаков. Эти стены неприступны, а их защитники сражаются с яростью львов на родной земле."},
+      {"text": "Юниты, защищающие территорию со Стенами Рогала Дорна, получают огромные бонусы к силе и регенерации. Враги разбиваются о эти стены как волны о скалы."}
     ]
   },
   {
@@ -75,15 +111,10 @@
     "uniques": [
       "+3 Faith for every 3 followers of the majority religion",
       "+20% Strength for all military units",
-      "Units gain double experience from combat",
       "+30% Gold from pillaging",
-      "Free Great General appears"
+      "-10% enemy Strength in this city"
     ],
-    "civilopediaText": [
-      {
-        "text": "Алтарь Тёмных Богов — место, где реальность истончается."
-      }
-    ]
+    "civilopediaText": [{"text": "Алтарь Тёмных Богов — место, где реальность истончается."}]
   },
   {
     "name": "Цитадель Легиона",
@@ -98,11 +129,7 @@
       "+30% Gold from pillaging",
       "+15% Strength when attacking"
     ],
-    "civilopediaText": [
-      {
-        "text": "Цитадель Легиона — укреплённая база предателей."
-      }
-    ]
+    "civilopediaText": [{"text": "Цитадель Легиона — укреплённая база предателей."}]
   },
   {
     "name": "Яма Душ",
@@ -113,16 +140,61 @@
     "culture": 1,
     "requiredTech": "Mathematics",
     "uniques": [
-      "Remove extra unhappiness from annexed cities",
+      "Removes extra unhappiness from annexed cities",
       "+20% Strength for all military units",
       "+15% Production when at war",
-      "Can only be built in annexed cities",
+      "Can only be built in [Annexed] cities",
       "+10% Strength vs Cities"
     ],
+    "civilopediaText": [{"text": "Яма Душ — место, где пленники приносятся в жертву Тёмным Богам."}]
+  },
+  {
+    "name": "Чёрный Трон Аббадона",
+    "uniqueTo": "Орды Хаоса",
+    "buildingType": "National Wonder",
+    "cost": 500,
+    "faith": 10,
+    "culture": 3,
+    "happiness": -5,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Алтарь Тёмных Богов",
+    "uniques": [
+      "+40% Strength for all military units when attacking",
+      "New [All] units start with +20 Experience",
+      "+50% Gold from pillaging",
+      "Free Great General appears",
+      "+30% Production when building [Military] units",
+      "Unit will heal 25 HP per turn in this city",
+      "+20% Strength vs Cities",
+      "Double experience from combat"
+    ],
+    "quote": "«Я — Аббадон Разоритель. Я веду Чёрный Крестовый Поход. Галактика падёт перед Хаосом.»",
     "civilopediaText": [
-      {
-        "text": "Яма Душ — место, где пленники приносятся в жертву Тёмным Богам."
-      }
+      {"text": "Чёрный Трон Аббадона — символ власти Разорителя, вождя Чёрного Легиона. Этот трон питается страданиями миллиардов и усиливает всех воинов Хаоса."},
+      {"text": "Юниты, рождённые под знаменем Чёрного Трона, получают опыт через кровавые ритуалы. Каждый убитый враг делает их сильнее."}
+    ]
+  },
+  {
+    "name": "Врата Варпа",
+    "uniqueTo": "Орды Хаоса",
+    "buildingType": "National Wonder",
+    "cost": 450,
+    "faith": 8,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Цитадель Легиона",
+    "uniques": [
+      "+35% Strength for all military units",
+      "+50% Production when at war",
+      "New [All] units start with +15 Experience",
+      "Unit will heal 40 HP per turn in this city",
+      "+30% Strength vs Cities",
+      "+25% Gold from pillaging",
+      "Free [Berserker] appears"
+    ],
+    "quote": "«Врата открыты. Демоны идут. Галактика горит.»",
+    "civilopediaText": [
+      {"text": "Врата Варпа — разрыв в реальности, через который демоны Оберека вторгаются в материальный мир. Это источник бесконечной демонической мощи."},
+      {"text": "Армии Хаоса, проходящие через Врата, получают благословение Тёмных Богов. Каждый воин становится проводником разрушительной энергии Варпа."}
     ]
   },
   {
@@ -135,17 +207,10 @@
     "requiredTech": "Metal Casting",
     "uniques": [
       "+2 Production for every 2 population",
-      "-30% Gold cost of building [Melee] units",
-      "-30% Gold cost of building [Ranged] units",
       "+50% Production when at war",
-      "Free [Warrior] appears when built",
       "+20% Strength for all military units"
     ],
-    "civilopediaText": [
-      {
-        "text": "Кузня Босса — гигантская мастерская, где орки создают своё оружие."
-      }
-    ]
+    "civilopediaText": [{"text": "Кузня Босса — гигантская мастерская, где орки создают своё оружие."}]
   },
   {
     "name": "Логово Сквиггов",
@@ -162,11 +227,7 @@
       "+10% Strength for [Mounted] units",
       "+1 Production from [Pasture] tiles"
     ],
-    "civilopediaText": [
-      {
-        "text": "Логово Сквиггов — место, где орки разводят своих боевых зверей."
-      }
-    ]
+    "civilopediaText": [{"text": "Логово Сквиггов — место, где орки разводят своих боевых зверей."}]
   },
   {
     "name": "Завод Мегаславы",
@@ -183,10 +244,55 @@
       "+15% Production when building [Siege] units",
       "+10% Strength for [Siege] units"
     ],
+    "civilopediaText": [{"text": "Завод Мегаславы — гигантская фабрика, где орки производят свои самые большие пушки."}]
+  },
+  {
+    "name": "Трон Горка и Морка",
+    "uniqueTo": "Орки",
+    "buildingType": "National Wonder",
+    "cost": 480,
+    "production": 8,
+    "gold": 5,
+    "happiness": 3,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Кузня Босса",
+    "uniques": [
+      "+35% Strength for all military units",
+      "New [All] units start with +15 Experience",
+      "+60% Production when building [Military] units",
+      "+50% Production when at war",
+      "Free Great General appears",
+      "Unit will heal 20 HP per turn in this city",
+      "+25% Strength for [Melee] units",
+      "+25% Strength for [Ranged] units"
+    ],
+    "quote": "«ГОРК! МОРК! ВАААГХ! МЫ ИДЁМ! МЫ ДЕРЁМСЯ! МЫ ПОБЕЖДАЕМ!»",
     "civilopediaText": [
-      {
-        "text": "Завод Мегаславы — гигантская фабрика, где орки производят свои самые большие пушки."
-      }
+      {"text": "Трон Горка и Морка — святыня орочьих богов войны. Здесь Боссы получают благословение на великий ВАААГХ! Трон излучает псионическую энергию, усиливающую всех орков в округе."},
+      {"text": "Орки, сражающиеся под знаменем Трона, становятся неудержимыми. Их оружие стреляет точнее, их броня крепче, их ярость не знает границ."}
+    ]
+  },
+  {
+    "name": "Великая Кузня",
+    "uniqueTo": "Орки",
+    "buildingType": "National Wonder",
+    "cost": 420,
+    "production": 10,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Завод Мегаславы",
+    "uniques": [
+      "+40% Production when building [Military] units",
+      "+30% Production when building [Siege] units",
+      "+30% Production when building [Armored] units",
+      "New [All] units start with +10 Experience",
+      "+20% Strength for all military units",
+      "Unit will heal 15 HP per turn in this city",
+      "+15% Strength vs Cities"
+    ],
+    "quote": "«БОЛЬШАЯ ПУШКА! БОЛЬШОЙ ТАНК! БОЛЬШОЙ ВАААГХ!»",
+    "civilopediaText": [
+      {"text": "Великая Кузня — крупнейшая орочья фабрика, где создаются самые разрушительные машины войны. Здесь куются Дефф Дредноуты и Боммеры размером с здание."},
+      {"text": "Производство в Великой Кузне не останавливается никогда. Орки-работники трудятся день и ночь, создавая бесконечные орды боевой техники."}
     ]
   },
   {
@@ -201,14 +307,9 @@
       "+3 Science for every 3 population",
       "-25% Science cost of researching new technologies",
       "Unit will heal 15 HP per turn in this city",
-      "+30% Strength in [Desert] tiles",
-      "Free Great Scientist appears"
+      "+30% Strength in [Desert] tiles"
     ],
-    "civilopediaText": [
-      {
-        "text": "Гробница Фараона — древнее хранилище знаний некронов."
-      }
-    ]
+    "civilopediaText": [{"text": "Гробница Фараона — древнее хранилище знаний некронов."}]
   },
   {
     "name": "Монолит Пробуждения",
@@ -225,11 +326,7 @@
       "New [Military] units start with +5 Experience",
       "-15% Science cost of researching new technologies"
     ],
-    "civilopediaText": [
-      {
-        "text": "Монолит Пробуждения — гигантская летающая крепость некронов."
-      }
-    ]
+    "civilopediaText": [{"text": "Монолит Пробуждения — гигантская летающая крепость некронов."}]
   },
   {
     "name": "Пилон-резонатор",
@@ -246,10 +343,55 @@
       "+20% Strength in [Desert] tiles",
       "Unit will heal 10 HP per turn in this city"
     ],
+    "civilopediaText": [{"text": "Пилон-резонатор — древнее устройство некронов."}]
+  },
+  {
+    "name": "Трон Фараона",
+    "uniqueTo": "Некроны",
+    "buildingType": "National Wonder",
+    "cost": 500,
+    "science": 10,
+    "culture": 5,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Гробница Фараона",
+    "uniques": [
+      "+35% Strength for all military units",
+      "New [All] units start with +20 Experience",
+      "-50% Science cost of researching new technologies",
+      "Unit will heal 40 HP per turn in this city",
+      "+50% Science from all buildings",
+      "+30% Strength in [Desert] tiles",
+      "Free Great Scientist appears",
+      "+25% Production when building [Military] units"
+    ],
+    "quote": "«Мы спали шестьдесят миллионов лет. Теперь мы пробудились. Галактика снова наша.»",
     "civilopediaText": [
-      {
-        "text": "Пилон-резонатор — древнее устройство некронов."
-      }
+      {"text": "Трон Фараона — центр управления гробницей-миром, где спит древний правитель некронов. Его пробуждение знаменует возвращение величайшей империи галактики."},
+      {"text": "Трон активирует все протоколы пробуждения, усиливая каждого некронского воина. Их тела регенерируют мгновенно, их оружие становится смертоноснее."}
+    ]
+  },
+  {
+    "name": "Монолит Вечности",
+    "uniqueTo": "Некроны",
+    "buildingType": "National Wonder",
+    "cost": 450,
+    "cityStrength": 20,
+    "science": 5,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Монолит Пробуждения",
+    "uniques": [
+      "+40% Strength for all military units",
+      "Unit will heal 50 HP per turn in this city",
+      "+30% Strength for cities",
+      "+25% Strength in [Desert] tiles",
+      "New [All] units start with +15 Experience",
+      "+20% Science from all buildings",
+      "+15% Production when building [Military] units"
+    ],
+    "quote": "«Вечность — это наше время. Смерть — это наш дар.»",
+    "civilopediaText": [
+      {"text": "Монолит Вечности — величайшее достижение некронских технологий. Этот монолит излучает энергию, восстанавливающую любые повреждения и усиливающую все системы."},
+      {"text": "Армии некронов под защитой Монолита становятся практически бессмертными. Их тела восстанавливаются быстрее, чем враги успевают нанести урон."}
     ]
   },
   {
@@ -269,11 +411,7 @@
       "New units start with +1 Experience",
       "+10% Science in cities with 3+ population"
     ],
-    "civilopediaText": [
-      {
-        "text": "Центр Координации — высокотехнологичный командный пункт Тау."
-      }
-    ]
+    "civilopediaText": [{"text": "Центр Координации — высокотехнологичный командный пункт Тау."}]
   },
   {
     "name": "Купол Кее'рала",
@@ -289,11 +427,7 @@
       "+20% Strength for ranged units",
       "New units start with +1 Experience"
     ],
-    "civilopediaText": [
-      {
-        "text": "Купол Кее'рала — священный храм Тау."
-      }
-    ]
+    "civilopediaText": [{"text": "Купол Кее'рала — священный храм Тау."}]
   },
   {
     "name": "Рельсотронная батарея",
@@ -310,10 +444,56 @@
       "+10% Strength vs Armored units",
       "+1 Production from [Mine] tiles"
     ],
+    "civilopediaText": [{"text": "Рельсотронная батарея — оборонительная позиция Тау."}]
+  },
+  {
+    "name": "Трон Эфирного",
+    "uniqueTo": "Тау",
+    "buildingType": "National Wonder",
+    "cost": 480,
+    "science": 8,
+    "culture": 5,
+    "happiness": 5,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Центр Координации",
+    "uniques": [
+      "+30% Strength for all military units",
+      "+40% Strength for [Ranged] units",
+      "New [All] units start with +15 Experience",
+      "+50% Science from all buildings",
+      "+30% Gold from trade routes",
+      "+25% Production when building [Military] units",
+      "Free Great Scientist appears",
+      "+20% Strength vs Armored units"
+    ],
+    "quote": "«Пять каст. Одна цель. Высшее Благо ведёт нас к звёздам.»",
     "civilopediaText": [
-      {
-        "text": "Рельсотронная батарея — оборонительная позиция Тау."
-      }
+      {"text": "Трон Эфирного — центр управления империей Тау, где Верховный Эфирный координирует все аспекты общества. Здесь принимаются решения, определяющие судьбу миллионов."},
+      {"text": "Тау, сражающиеся под знаменем Трона Эфирного, получают доступ к передовым технологиям и тактическим данным. Их координация безупречна, их оружие смертоносно."}
+    ]
+  },
+  {
+    "name": "Купол Высшего Блага",
+    "uniqueTo": "Тау",
+    "buildingType": "National Wonder",
+    "cost": 430,
+    "science": 6,
+    "happiness": 8,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Купол Кее'рала",
+    "uniques": [
+      "+35% Strength for [Ranged] units",
+      "+25% Strength for all military units",
+      "New [All] units start with +10 Experience",
+      "+30% Science from all buildings",
+      "+20% Happiness from all buildings",
+      "Unit will heal 20 HP per turn in this city",
+      "+15% Production when building [Military] units"
+    ],
+    "quote": "«Высшее Благо — это путь. Высшее Благо — это цель. Высшее Благо — это будущее.»",
+    "civilopediaText": [
+      {"text": "Купол Высшего Блага — величайший храм философии Тау, где изучаются и совершенствуются принципы объединения галактики. Это сердце духовной силы империи."},
+      {"text": "Воины Тау, благословлённые Куполом, сражаются с непоколебимой верой в правоту своего дела. Их мораль незыблема, их решимость абсолютна."}
     ]
   },
   {
@@ -332,11 +512,7 @@
       "Unit will heal 10 HP per turn in this city",
       "+15% Gold from trade routes"
     ],
-    "civilopediaText": [
-      {
-        "text": "Храм Иsha — священное место эльдаров."
-      }
-    ]
+    "civilopediaText": [{"text": "Храм Иsha — священное место эльдаров."}]
   },
   {
     "name": "Камнемост",
@@ -352,11 +528,7 @@
       "+15% Strength for all military units",
       "Unit will heal 10 HP per turn in this city"
     ],
-    "civilopediaText": [
-      {
-        "text": "Камнемост — древний храм эльдаров."
-      }
-    ]
+    "civilopediaText": [{"text": "Камнемост — древний храм эльдаров."}]
   },
   {
     "name": "Путь Мёртвых",
@@ -371,10 +543,55 @@
       "+15% Culture from all buildings",
       "+10% Strength for all military units"
     ],
+    "civilopediaText": [{"text": "Путь Мёртвых — межизмерный тоннель эльдаров."}]
+  },
+  {
+    "name": "Трон Инед",
+    "uniqueTo": "Эльдары",
+    "buildingType": "National Wonder",
+    "cost": 490,
+    "culture": 8,
+    "faith": 5,
+    "happiness": 5,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Храм Иsha",
+    "uniques": [
+      "+35% Strength for all military units",
+      "+2 Movement for all military units",
+      "New [All] units start with +20 Experience",
+      "+50% Culture from all buildings",
+      "+40% Culture from Wonders",
+      "Unit will heal 30 HP per turn in this city",
+      "+25% Gold from trade routes",
+      "Free Great Prophet appears"
+    ],
+    "quote": "«Мы помним всё. Мы видим всё. Мы — последние хранители древней мудрости.»",
     "civilopediaText": [
-      {
-        "text": "Путь Мёртвых — межизмерный тоннель эльдаров."
-      }
+      {"text": "Трон Инед — древнейшая реликвия эльдаров, хранящая души миллиардов погибших сородичей. Это сердце духовной силы вымирающей расы."},
+      {"text": "Эльдары, благословлённые Троном Инед, получают доступ к знаниям и навыкам всех предыдущих поколений. Их скорость и мастерство превосходят всё известное."}
+    ]
+  },
+  {
+    "name": "Путь Аспектов",
+    "uniqueTo": "Эльдары",
+    "buildingType": "National Wonder",
+    "cost": 440,
+    "culture": 6,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Камнемост",
+    "uniques": [
+      "+40% Strength for all military units",
+      "+3 Movement for all military units",
+      "New [All] units start with +15 Experience",
+      "+30% Culture from all buildings",
+      "Unit will heal 25 HP per turn in this city",
+      "+20% Strength vs Cities",
+      "+15% Production when building [Military] units"
+    ],
+    "quote": "«Каждый аспект — это путь. Каждый путь — это совершенство. Мы — воины всех путей.»",
+    "civilopediaText": [
+      {"text": "Путь Аспектов — священный храм, где эльдары-воины совершенствуют своё мастерство в различных боевых аспектах. Здесь рождаются величайшие воины расы."},
+      {"text": "Воины, прошедшие через Путь Аспектов, становятся живым оружием. Их скорость не имеет аналогов, их точность абсолютна, их решимость непоколебима."}
     ]
   },
   {
@@ -392,11 +609,7 @@
       "+25% Strength vs Cities",
       "Unit will heal 10 HP per turn in this city"
     ],
-    "civilopediaText": [
-      {
-        "text": "Улей-улей — биологическая структура тиранидов."
-      }
-    ]
+    "civilopediaText": [{"text": "Улей-улей — биологическая структура тиранидов."}]
   },
   {
     "name": "Узел Синапсов",
@@ -413,11 +626,7 @@
       "Unit will heal 15 HP per turn in this city",
       "+10% Strength vs Wounded units"
     ],
-    "civilopediaText": [
-      {
-        "text": "Узел Синапсов — биологический командный центр тиранидов."
-      }
-    ]
+    "civilopediaText": [{"text": "Узел Синапсов — биологический командный центр тиранидов."}]
   },
   {
     "name": "Споровая Лощина",
@@ -434,10 +643,56 @@
       "+10% Strength for [Mounted] units",
       "+1 Food from [Pasture] tiles"
     ],
+    "civilopediaText": [{"text": "Споровая Лощина — биологическая структура, где тираниды выращивают быстрых хищников."}]
+  },
+  {
+    "name": "Теневой Узел",
+    "uniqueTo": "Тираниды",
+    "buildingType": "National Wonder",
+    "cost": 470,
+    "food": 10,
+    "production": 5,
+    "requiredTech": "Plastics",
+    "requiredBuilding": "Улей-улей",
+    "uniques": [
+      "+40% Strength for all military units",
+      "New [All] units start with +20 Experience",
+      "+60% Food from all tiles",
+      "+50% Production when building [Military] units",
+      "Unit will heal 35 HP per turn in this city",
+      "+30% Strength vs Cities",
+      "+25% Strength vs Wounded units",
+      "+15% growth rate in all cities"
+    ],
+    "quote": "«Мы — голод. Мы — эволюция. Мы — конец всего.»",
     "civilopediaText": [
-      {
-        "text": "Споровая Лощина — биологическая структура, где тираниды выращивают быстрых хищников."
-      }
+      {"text": "Теневой Узел — центр управления флотом-ульем тиранидов, где Теневая в Сваре координирует поглощение целых миров. Это мозг биологической машины уничтожения."},
+      {"text": "Тираниды под контролем Теневого Узла эволюционируют с невероятной скоростью. Каждая поглощённая биомасса делает рой сильнее, адаптивнее, смертоноснее."}
+    ]
+  },
+  {
+    "name": "Биокорабль-Улей",
+    "uniqueTo": "Тираниды",
+    "buildingType": "National Wonder",
+    "cost": 420,
+    "food": 8,
+    "production": 4,
+    "requiredTech": "Radar",
+    "requiredBuilding": "Узел Синапсов",
+    "uniques": [
+      "+35% Strength for all military units",
+      "New [All] units start with +15 Experience",
+      "+50% Food from all tiles",
+      "+40% Production when building [Military] units",
+      "Unit will heal 25 HP per turn in this city",
+      "+25% Strength vs Cities",
+      "+20% Strength vs Wounded units",
+      "+10% growth rate in all cities"
+    ],
+    "quote": "«Поглощение. Адаптация. Эволюция. Повторить.»",
+    "civilopediaText": [
+      {"text": "Биокорабль-Улей — живое судно тиранидов, способное поглощать целые планеты. Это сердце экспансии роя, источник бесконечной биомассы."},
+      {"text": "Тираниды, рождённые в Биокорабле-Улье, являются совершенными формами жизни. Они быстрее, сильнее и адаптивнее всех предыдущих поколений."}
     ]
   }
 ]
