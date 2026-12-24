@@ -67,7 +67,7 @@
     "cost": 400,
     "requiredTech": "Plastics",
     "upgradesTo": "Mechanized Infantry",
-    "obsoleteTech": "Mobile Tactics",
+    "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+35% Strength when attacking",
       "+25% Strength when defending",
@@ -131,7 +131,7 @@
     "rangedStrength": 22,
     "cost": 140,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+15% Strength vs Land units",
@@ -231,7 +231,7 @@
     "rangedStrength": 40,
     "cost": 275,
     "requiredTech": "Steam Power",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+30% Strength vs Land units",
@@ -250,7 +250,7 @@
     "strength": 40,
     "cost": 250,
     "requiredTech": "Military Science",
-    "upgradesTo": "Landship",
+    "upgradesTo": "Tank",
     "obsoleteTech": "Combustion",
     "uniques": [
       "Can move after attacking",
@@ -312,7 +312,7 @@
     "rangedStrength": 25,
     "cost": 130,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Wounded units",
@@ -389,7 +389,7 @@
     "rangedStrength": 20,
     "cost": 100,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Wounded units",
@@ -408,7 +408,7 @@
     "rangedStrength": 35,
     "cost": 220,
     "requiredTech": "Steam Power",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+25% Strength vs Land units",
@@ -448,7 +448,7 @@
     "strength": 35,
     "cost": 200,
     "requiredTech": "Military Science",
-    "upgradesTo": "Landship",
+    "upgradesTo": "Tank",
     "obsoleteTech": "Combustion",
     "uniques": [
       "Can move after attacking",
@@ -549,7 +549,7 @@
     "rangedStrength": 24,
     "cost": 160,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Land units",
@@ -569,7 +569,7 @@
     "rangedStrength": 38,
     "cost": 290,
     "requiredTech": "Steam Power",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+25% Strength vs Land units",
@@ -692,7 +692,7 @@
     "rangedStrength": 28,
     "cost": 180,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+25% Strength when attacking",
@@ -714,7 +714,7 @@
     "cost": 340,
     "requiredTech": "Advanced Ballistics",
     "upgradesTo": "Infantry",
-    "obsoleteTech": "Mobile Tactics",
+    "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+35% Strength vs Land units",
       "Can attack twice",
@@ -733,7 +733,7 @@
     "rangedStrength": 38,
     "cost": 220,
     "requiredTech": "Military Science",
-    "upgradesTo": "Landship",
+    "upgradesTo": "Tank",
     "obsoleteTech": "Combustion",
     "uniques": [
       "Can move after attacking",
@@ -875,7 +875,7 @@
     "rangedStrength": 26,
     "cost": 170,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+30% Strength when attacking",
@@ -915,7 +915,7 @@
     "strength": 38,
     "cost": 240,
     "requiredTech": "Military Science",
-    "upgradesTo": "Landship",
+    "upgradesTo": "Tank",
     "obsoleteTech": "Combustion",
     "uniques": [
       "Can move after attacking",
@@ -930,7 +930,7 @@
     "name": "Вайпер",
     "unitType": "Armored",
     "uniqueTo": "Эльдары",
-    "replaces": "Landship",
+    "replaces": "Cavalry",
     "movement": 5,
     "strength": 50,
     "rangedStrength": 55,
@@ -1077,7 +1077,7 @@
     "rangedStrength": 24,
     "cost": 140,
     "requiredTech": "Machinery",
-    "upgradesTo": "Gatling Gun",
+    "upgradesTo": "Rifleman",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Land units",
@@ -1098,7 +1098,7 @@
     "cost": 320,
     "requiredTech": "Advanced Ballistics",
     "upgradesTo": "Infantry",
-    "obsoleteTech": "Mobile Tactics",
+    "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+30% Strength vs Land units",
       "Can attack twice",
@@ -1117,7 +1117,7 @@
     "strength": 38,
     "cost": 230,
     "requiredTech": "Military Science",
-    "upgradesTo": "Landship",
+    "upgradesTo": "Tank",
     "obsoleteTech": "Combustion",
     "uniques": [
       "Can move after attacking",
