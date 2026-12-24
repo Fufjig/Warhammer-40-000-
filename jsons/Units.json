@@ -1,5 +1,24 @@
 [
   {
+    "name": "Ветеран Имперской Гвардии",
+    "unitType": "Melee",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Longswordsman",
+    "movement": 2,
+    "strength": 35,
+    "cost": 200,
+    "requiredTech": "Steel",
+    "upgradesTo": "Musketman",
+    "obsoleteTech": "Metallurgy",
+    "uniques": [
+      "+20% Strength when attacking",
+      "+10% Strength when defending",
+      "Heals 10 damage if it kills a unit",
+      "Can move after attacking"
+    ],
+    "attackSound": "metalhit"
+  },
+  {
     "name": "Сестра Битвы",
     "unitType": "Melee",
     "uniqueTo": "Империум Человечества",
@@ -8,7 +27,7 @@
     "strength": 32,
     "cost": 180,
     "requiredTech": "Gunpowder",
-    "upgradesTo": "Rifleman",
+    "upgradesTo": "Космодесантник",
     "obsoleteTech": "Replaceable Parts",
     "uniques": [
       "+25% Strength when attacking",
@@ -19,7 +38,7 @@
     "attackSound": "machinegun"
   },
   {
-    "name": "Астартес-десантник",
+    "name": "Космодесантник",
     "unitType": "Melee",
     "uniqueTo": "Империум Человечества",
     "replaces": "Rifleman",
@@ -27,7 +46,7 @@
     "strength": 50,
     "cost": 350,
     "requiredTech": "Replaceable Parts",
-    "upgradesTo": "Infantry",
+    "upgradesTo": "Примарис",
     "obsoleteTech": "Plastics",
     "uniques": [
       "+30% Strength when attacking",
@@ -39,13 +58,34 @@
     "attackSound": "machinegun"
   },
   {
-    "name": "Виверн",
-    "unitType": "Siege",
+    "name": "Примарис",
+    "unitType": "Melee",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Infantry",
+    "movement": 3,
+    "strength": 65,
+    "cost": 400,
+    "requiredTech": "Plastics",
+    "upgradesTo": "Mechanized Infantry",
+    "obsoleteTech": "Mobile Tactics",
+    "uniques": [
+      "+35% Strength when attacking",
+      "+25% Strength when defending",
+      "Heals 20 damage if it kills a unit",
+      "Can move after attacking",
+      "Ignores terrain cost",
+      "+10% Strength vs Wounded units"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Псайкер",
+    "unitType": "Ranged",
     "uniqueTo": "Империум Человечества",
     "replaces": "Artillery",
     "movement": 2,
-    "strength": 35,
-    "rangedStrength": 50,
+    "strength": 30,
+    "rangedStrength": 55,
     "range": 3,
     "cost": 320,
     "requiredTech": "Dynamite",
@@ -55,9 +95,70 @@
       "+40% Strength vs Cities",
       "+25% Strength vs Land units",
       "Can attack twice",
-      "Must set up to attack"
+      "+15% Strength vs Wounded units",
+      "Can see invisible units"
     ],
-    "attackSound": "artillery"
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Дредноут",
+    "unitType": "Armored",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Tank",
+    "movement": 4,
+    "strength": 70,
+    "cost": 375,
+    "requiredTech": "Radar",
+    "upgradesTo": "Modern Armor",
+    "obsoleteTech": "Advanced Ballistics",
+    "uniques": [
+      "+30% Strength vs Cities",
+      "+25% Strength when defending",
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "+15% Strength vs Armored units",
+      "Unit will heal 10 HP per turn"
+    ],
+    "attackSound": "tankshot"
+  },
+  {
+    "name": "Имперский Гвардеец",
+    "unitType": "Ranged",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Crossbowman",
+    "movement": 2,
+    "strength": 18,
+    "rangedStrength": 22,
+    "cost": 140,
+    "requiredTech": "Machinery",
+    "upgradesTo": "Gatling Gun",
+    "obsoleteTech": "Steam Power",
+    "uniques": [
+      "+15% Strength vs Land units",
+      "Can attack twice",
+      "+1 Movement in [Plains] tiles",
+      "+1 Movement in [Grassland] tiles"
+    ],
+    "attackSound": "arrow"
+  },
+  {
+    "name": "Ландскнехт",
+    "unitType": "Armored",
+    "uniqueTo": "Империум Человечества",
+    "replaces": "Knight",
+    "movement": 4,
+    "strength": 28,
+    "cost": 180,
+    "requiredTech": "Chivalry",
+    "upgradesTo": "Cavalry",
+    "obsoleteTech": "Military Science",
+    "uniques": [
+      "Can move after attacking",
+      "+25% Strength vs Melee units",
+      "Ignores terrain cost",
+      "No defensive terrain bonus"
+    ],
+    "attackSound": "horse"
   },
   {
     "name": "Инквизитор",
@@ -79,26 +180,6 @@
       "+1 Movement"
     ],
     "attackSound": "arrow"
-  },
-  {
-    "name": "Леман Русс",
-    "unitType": "Armored",
-    "uniqueTo": "Империум Человечества",
-    "replaces": "Tank",
-    "movement": 4,
-    "strength": 70,
-    "cost": 375,
-    "requiredTech": "Radar",
-    "upgradesTo": "Modern Armor",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+30% Strength vs Cities",
-      "+25% Strength when defending",
-      "Can move after attacking",
-      "No defensive terrain bonus",
-      "+15% Strength vs Armored units"
-    ],
-    "attackSound": "tankshot"
   },
   {
     "name": "Легионер Хаоса",
@@ -150,7 +231,7 @@
     "rangedStrength": 40,
     "cost": 275,
     "requiredTech": "Steam Power",
-    "upgradesTo": "Rifleman",
+    "upgradesTo": "Gatling Gun",
     "obsoleteTech": "Advanced Ballistics",
     "uniques": [
       "+30% Strength vs Land units",
@@ -169,7 +250,7 @@
     "strength": 40,
     "cost": 250,
     "requiredTech": "Military Science",
-    "upgradesTo": "Cavalry",
+    "upgradesTo": "Landship",
     "obsoleteTech": "Combustion",
     "uniques": [
       "Can move after attacking",
@@ -202,571 +283,6 @@
     "attackSound": "artillery"
   },
   {
-    "name": "Меганоб",
-    "unitType": "Melee",
-    "uniqueTo": "Орки",
-    "replaces": "Musketman",
-    "movement": 2,
-    "strength": 34,
-    "cost": 150,
-    "requiredTech": "Gunpowder",
-    "upgradesTo": "Rifleman",
-    "obsoleteTech": "Replaceable Parts",
-    "uniques": [
-      "+30% Strength when attacking",
-      "+15% Strength",
-      "Heals 10 damage if it kills a unit",
-      "Can move after attacking"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Шокруйна Бойз",
-    "unitType": "Ranged",
-    "uniqueTo": "Орки",
-    "replaces": "Crossbowman",
-    "movement": 2,
-    "strength": 22,
-    "rangedStrength": 35,
-    "cost": 220,
-    "requiredTech": "Steam Power",
-    "upgradesTo": "Rifleman",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+25% Strength vs Land units",
-      "+20% Strength vs Wounded units",
-      "+1 Movement in [Jungle] tiles",
-      "+1 Movement in [Forest] tiles"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Дефф Дредноут",
-    "unitType": "Armored",
-    "uniqueTo": "Орки",
-    "replaces": "Tank",
-    "movement": 3,
-    "strength": 65,
-    "cost": 340,
-    "requiredTech": "Radar",
-    "upgradesTo": "Modern Armor",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+35% Strength vs Cities",
-      "+20% Strength when attacking",
-      "Can move after attacking",
-      "Heals 10 damage if it kills a unit",
-      "Ignores terrain cost"
-    ],
-    "attackSound": "tankshot"
-  },
-  {
-    "name": "Боммер",
-    "unitType": "Siege",
-    "uniqueTo": "Орки",
-    "replaces": "Catapult",
-    "movement": 2,
-    "strength": 15,
-    "rangedStrength": 30,
-    "cost": 120,
-    "requiredTech": "Mathematics",
-    "upgradesTo": "Trebuchet",
-    "obsoleteTech": "Physics",
-    "uniques": [
-      "+50% Strength vs Cities",
-      "+30% Strength vs Land units",
-      "Can attack twice",
-      "No defensive terrain bonus"
-    ],
-    "attackSound": "throw"
-  },
-  {
-    "name": "Варбаг на кабане",
-    "unitType": "Armored",
-    "uniqueTo": "Орки",
-    "replaces": "Cavalry",
-    "movement": 5,
-    "strength": 35,
-    "cost": 200,
-    "requiredTech": "Military Science",
-    "upgradesTo": "Cavalry",
-    "obsoleteTech": "Combustion",
-    "uniques": [
-      "Can move after attacking",
-      "+25% Strength vs Cities",
-      "Ignores terrain cost",
-      "+1 Movement in [Hill] tiles",
-      "+1 Movement in [Forest] tiles",
-      "+1 Movement in [Jungle] tiles",
-      "+15% Strength vs Melee units"
-    ],
-    "attackSound": "horse"
-  },
-  {
-    "name": "Некрон-Лорд",
-    "unitType": "Melee",
-    "uniqueTo": "Некроны",
-    "replaces": "Musketman",
-    "movement": 2,
-    "strength": 38,
-    "cost": 220,
-    "requiredTech": "Gunpowder",
-    "upgradesTo": "Rifleman",
-    "obsoleteTech": "Replaceable Parts",
-    "uniques": [
-      "+25% Strength when defending",
-      "Unit will heal 20 HP per turn",
-      "+20% Strength in [Desert] tiles",
-      "Can move after attacking"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Локхуст",
-    "unitType": "Ranged",
-    "uniqueTo": "Некроны",
-    "replaces": "Crossbowman",
-    "movement": 3,
-    "strength": 28,
-    "rangedStrength": 38,
-    "cost": 290,
-    "requiredTech": "Steam Power",
-    "upgradesTo": "Rifleman",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+25% Strength vs Land units",
-      "Can attack twice",
-      "Unit will heal 15 HP per turn",
-      "Ignores terrain cost",
-      "+15% Strength in [Desert] tiles"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Иммортил",
-    "unitType": "Ranged",
-    "uniqueTo": "Некроны",
-    "replaces": "Rifleman",
-    "movement": 2,
-    "strength": 30,
-    "rangedStrength": 42,
-    "cost": 300,
-    "requiredTech": "Replaceable Parts",
-    "upgradesTo": "Infantry",
-    "obsoleteTech": "Plastics",
-    "uniques": [
-      "+30% Strength vs Land units",
-      "Can attack twice",
-      "Unit will heal 15 HP per turn",
-      "+20% Strength when defending"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Каноптек",
-    "unitType": "Armored",
-    "uniqueTo": "Некроны",
-    "replaces": "Tank",
-    "movement": 3,
-    "strength": 75,
-    "cost": 400,
-    "requiredTech": "Radar",
-    "upgradesTo": "Modern Armor",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+35% Strength when defending",
-      "Unit will heal 25 HP per turn",
-      "+20% Strength vs Armored units",
-      "Can move after attacking",
-      "Ignores terrain cost"
-    ],
-    "attackSound": "tankshot"
-  },
-  {
-    "name": "Пирамидный Монолит",
-    "unitType": "Siege",
-    "uniqueTo": "Некроны",
-    "replaces": "Artillery",
-    "movement": 2,
-    "strength": 50,
-    "rangedStrength": 60,
-    "range": 3,
-    "cost": 380,
-    "requiredTech": "Dynamite",
-    "upgradesTo": "Rocket Artillery",
-    "obsoleteTech": "Rocketry",
-    "uniques": [
-      "+50% Strength vs Cities",
-      "+35% Strength vs Land units",
-      "Unit will heal 20 HP per turn",
-      "Can attack twice",
-      "+25% Strength when defending"
-    ],
-    "attackSound": "artillery"
-  },
-  {
-    "name": "Тау-Коммандо",
-    "unitType": "Scout",
-    "uniqueTo": "Тау",
-    "replaces": "Scout",
-    "movement": 3,
-    "strength": 14,
-    "rangedStrength": 18,
-    "cost": 90,
-    "requiredTech": "Trapping",
-    "upgradesTo": "Archer",
-    "obsoleteTech": "Machinery",
-    "uniques": [
-      "Can see over obstacles",
-      "Can see invisible units",
-      "+20% Strength when attacking",
-      "Ignores terrain cost",
-      "+1 Movement"
-    ],
-    "attackSound": "arrow"
-  },
-  {
-    "name": "Хаммерхед",
-    "unitType": "Armored",
-    "uniqueTo": "Тау",
-    "replaces": "Tank",
-    "movement": 4,
-    "strength": 60,
-    "rangedStrength": 70,
-    "cost": 360,
-    "requiredTech": "Radar",
-    "upgradesTo": "Modern Armor",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+30% Strength vs Land units",
-      "+25% Strength when defending",
-      "Can move after attacking",
-      "Can attack twice"
-    ],
-    "attackSound": "tankshot"
-  },
-  {
-    "name": "Broadside",
-    "unitType": "Ranged",
-    "uniqueTo": "Тау",
-    "replaces": "Rifleman",
-    "movement": 2,
-    "strength": 35,
-    "rangedStrength": 55,
-    "cost": 340,
-    "requiredTech": "Advanced Ballistics",
-    "upgradesTo": "Infantry",
-    "obsoleteTech": "Mobile Tactics",
-    "uniques": [
-      "+35% Strength vs Land units",
-      "Can attack twice",
-      "+20% Strength vs Armored units",
-      "+15% Strength when defending"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Пирранья",
-    "unitType": "Armored",
-    "uniqueTo": "Тау",
-    "replaces": "Cavalry",
-    "movement": 5,
-    "strength": 32,
-    "rangedStrength": 38,
-    "cost": 220,
-    "requiredTech": "Military Science",
-    "upgradesTo": "Cavalry",
-    "obsoleteTech": "Combustion",
-    "uniques": [
-      "Can move after attacking",
-      "+25% Strength vs Land units",
-      "Ignores terrain cost",
-      "+2 Movement",
-      "Can attack twice"
-    ],
-    "attackSound": "horse"
-  },
-  {
-    "name": "AX39 Тайд Шарк",
-    "unitType": "Fighter",
-    "uniqueTo": "Тау",
-    "replaces": "Fighter",
-    "movement": 1,
-    "strength": 45,
-    "rangedStrength": 55,
-    "cost": 325,
-    "requiredTech": "Radar",
-    "upgradesTo": "Jet Fighter",
-    "obsoleteTech": "Lasers",
-    "uniques": [
-      "+30% Strength vs Bomber",
-      "+25% Strength vs Fighter",
-      "6 tiles in radius sight range",
-      "Can attack twice"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Хара Квин",
-    "unitType": "Melee",
-    "uniqueTo": "Эльдары",
-    "replaces": "Musketman",
-    "movement": 3,
-    "strength": 34,
-    "cost": 190,
-    "requiredTech": "Gunpowder",
-    "upgradesTo": "Rifleman",
-    "obsoleteTech": "Replaceable Parts",
-    "uniques": [
-      "+25% Strength when attacking",
-      "Can move after attacking",
-      "+2 Movement in [Forest] tiles",
-      "+2 Movement in [Jungle] tiles",
-      "Heals 10 damage if it kills a unit"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Фантом",
-    "unitType": "Armored",
-    "uniqueTo": "Эльдары",
-    "replaces": "Tank",
-    "movement": 5,
-    "strength": 55,
-    "rangedStrength": 60,
-    "cost": 350,
-    "requiredTech": "Radar",
-    "upgradesTo": "Modern Armor",
-    "obsoleteTech": "Advanced Ballistics",
-    "uniques": [
-      "+30% Strength when defending",
-      "Can move after attacking",
-      "Ignores terrain cost",
-      "+20% Strength vs Land units",
-      "Can attack twice"
-    ],
-    "attackSound": "tankshot"
-  },
-  {
-    "name": "Призрак",
-    "unitType": "Scout",
-    "uniqueTo": "Эльдары",
-    "replaces": "Scout",
-    "movement": 4,
-    "strength": 16,
-    "rangedStrength": 22,
-    "cost": 110,
-    "requiredTech": "Trapping",
-    "upgradesTo": "Archer",
-    "obsoleteTech": "Machinery",
-    "uniques": [
-      "Can see over obstacles",
-      "Can see invisible units",
-      "Invisible to others",
-      "+25% Strength when attacking",
-      "Ignores terrain cost"
-    ],
-    "attackSound": "arrow"
-  },
-  {
-    "name": "Призрачный Рыцарь",
-    "unitType": "Armored",
-    "uniqueTo": "Эльдары",
-    "replaces": "Cavalry",
-    "movement": 5,
-    "strength": 38,
-    "cost": 240,
-    "requiredTech": "Military Science",
-    "upgradesTo": "Cavalry",
-    "obsoleteTech": "Combustion",
-    "uniques": [
-      "Can move after attacking",
-      "+30% Strength vs Melee units",
-      "Ignores terrain cost",
-      "+2 Movement",
-      "Heals 10 damage if it kills a unit"
-    ],
-    "attackSound": "horse"
-  },
-  {
-    "name": "Вайпер",
-    "unitType": "Armored",
-    "uniqueTo": "Эльдары",
-    "replaces": "Cavalry",
-    "movement": 5,
-    "strength": 50,
-    "rangedStrength": 55,
-    "cost": 320,
-    "requiredTech": "Combustion",
-    "upgradesTo": "Cavalry",
-    "obsoleteTech": "Radar",
-    "uniques": [
-      "Can move after attacking",
-      "+25% Strength vs Land units",
-      "Ignores terrain cost",
-      "Can attack twice",
-      "+15% Strength when defending"
-    ],
-    "attackSound": "tankshot"
-  },
-  {
-    "name": "Хормгаунт",
-    "unitType": "Melee",
-    "uniqueTo": "Тираниды",
-    "replaces": "Warrior",
-    "movement": 2,
-    "strength": 10,
-    "cost": 30,
-    "upgradesTo": "Swordsman",
-    "obsoleteTech": "Iron Working",
-    "uniques": [
-      "+15% Strength when attacking",
-      "Heals 5 damage if it kills a unit",
-      "Can move after attacking",
-      "-50% Gold cost of building [Melee] units"
-    ],
-    "attackSound": "metalhit"
-  },
-  {
-    "name": "Рипер",
-    "unitType": "Melee",
-    "uniqueTo": "Тираниды",
-    "replaces": "Musketman",
-    "movement": 3,
-    "strength": 36,
-    "cost": 180,
-    "requiredTech": "Gunpowder",
-    "upgradesTo": "Rifleman",
-    "obsoleteTech": "Replaceable Parts",
-    "uniques": [
-      "+30% Strength when attacking",
-      "Heals 15 damage if it kills a unit",
-      "Can move after attacking",
-      "+20% Strength vs Wounded units",
-      "+1 Movement in [Jungle] tiles"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Равенер",
-    "unitType": "Armored",
-    "uniqueTo": "Тираниды",
-    "replaces": "Cavalry",
-    "movement": 5,
-    "strength": 38,
-    "cost": 230,
-    "requiredTech": "Military Science",
-    "upgradesTo": "Cavalry",
-    "obsoleteTech": "Combustion",
-    "uniques": [
-      "Can move after attacking",
-      "+30% Strength vs Melee units",
-      "Heals 15 damage if it kills a unit",
-      "Ignores terrain cost",
-      "+20% Strength vs Wounded units"
-    ],
-    "attackSound": "horse"
-  },
-  {
-    "name": "Малакей",
-    "unitType": "Ranged",
-    "uniqueTo": "Тираниды",
-    "replaces": "Rifleman",
-    "movement": 2,
-    "strength": 30,
-    "rangedStrength": 50,
-    "cost": 320,
-    "requiredTech": "Advanced Ballistics",
-    "upgradesTo": "Infantry",
-    "obsoleteTech": "Mobile Tactics",
-    "uniques": [
-      "+30% Strength vs Land units",
-      "Can attack twice",
-      "Heals 15 damage if it kills a unit",
-      "+20% Strength vs Wounded units",
-      "+15% Strength in [Jungle] tiles"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Тиранид Прайм",
-    "unitType": "Melee",
-    "uniqueTo": "Тираниды",
-    "replaces": "Rifleman",
-    "movement": 3,
-    "strength": 55,
-    "cost": 340,
-    "requiredTech": "Replaceable Parts",
-    "upgradesTo": "Infantry",
-    "obsoleteTech": "Plastics",
-    "uniques": [
-      "+35% Strength when attacking",
-      "+20% Strength when defending",
-      "Heals 20 damage if it kills a unit",
-      "Can move after attacking",
-      "+25% Strength vs Wounded units"
-    ],
-    "attackSound": "machinegun"
-  },
-  {
-    "name": "Космодесантник",
-    "unitType": "Melee",
-    "uniqueTo": "Империум Человечества",
-    "replaces": "Longswordsman",
-    "movement": 2,
-    "strength": 35,
-    "cost": 200,
-    "requiredTech": "Steel",
-    "upgradesTo": "Musketman",
-    "obsoleteTech": "Metallurgy",
-    "uniques": [
-      "+20% Strength when attacking",
-      "+10% Strength when defending",
-      "Heals 10 damage if it kills a unit",
-      "Can move after attacking"
-    ],
-    "attackSound": "metalhit"
-  },
-  {
-    "name": "Имперский Гвардеец",
-    "unitType": "Ranged",
-    "uniqueTo": "Империум Человечества",
-    "replaces": "Crossbowman",
-    "movement": 2,
-    "strength": 18,
-    "rangedStrength": 22,
-    "cost": 140,
-    "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
-    "obsoleteTech": "Steam Power",
-    "uniques": [
-      "+15% Strength vs Land units",
-      "Can attack twice",
-      "+1 Movement in [Plains] tiles",
-      "+1 Movement in [Grassland] tiles"
-    ],
-    "attackSound": "arrow"
-  },
-  {
-    "name": "Ландскнехт",
-    "unitType": "Armored",
-    "uniqueTo": "Империум Человечества",
-    "replaces": "Knight",
-    "movement": 4,
-    "strength": 28,
-    "cost": 180,
-    "requiredTech": "Chivalry",
-    "upgradesTo": "Cavalry",
-    "obsoleteTech": "Military Science",
-    "uniques": [
-      "Can move after attacking",
-      "+25% Strength vs Melee units",
-      "Ignores terrain cost",
-      "No defensive terrain bonus"
-    ],
-    "attackSound": "horse"
-  },
-  {
     "name": "Берсерк Хаоса",
     "unitType": "Melee",
     "uniqueTo": "Орды Хаоса",
@@ -796,7 +312,7 @@
     "rangedStrength": 25,
     "cost": 130,
     "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
+    "upgradesTo": "Gatling Gun",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Wounded units",
@@ -845,6 +361,25 @@
     "attackSound": "metalhit"
   },
   {
+    "name": "Меганоб",
+    "unitType": "Melee",
+    "uniqueTo": "Орки",
+    "replaces": "Musketman",
+    "movement": 2,
+    "strength": 34,
+    "cost": 150,
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "Rifleman",
+    "obsoleteTech": "Replaceable Parts",
+    "uniques": [
+      "+30% Strength when attacking",
+      "+15% Strength",
+      "Heals 10 damage if it kills a unit",
+      "Can move after attacking"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
     "name": "Бойз",
     "unitType": "Ranged",
     "uniqueTo": "Орки",
@@ -854,7 +389,7 @@
     "rangedStrength": 20,
     "cost": 100,
     "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
+    "upgradesTo": "Gatling Gun",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Wounded units",
@@ -862,6 +397,26 @@
       "+1 Movement in [Forest] tiles"
     ],
     "attackSound": "arrow"
+  },
+  {
+    "name": "Шокруйна Бойз",
+    "unitType": "Ranged",
+    "uniqueTo": "Орки",
+    "replaces": "Crossbowman",
+    "movement": 2,
+    "strength": 22,
+    "rangedStrength": 35,
+    "cost": 220,
+    "requiredTech": "Steam Power",
+    "upgradesTo": "Gatling Gun",
+    "obsoleteTech": "Advanced Ballistics",
+    "uniques": [
+      "+25% Strength vs Land units",
+      "+20% Strength vs Wounded units",
+      "+1 Movement in [Jungle] tiles",
+      "+1 Movement in [Forest] tiles"
+    ],
+    "attackSound": "machinegun"
   },
   {
     "name": "Варбаг",
@@ -885,6 +440,68 @@
     "attackSound": "horse"
   },
   {
+    "name": "Варбаг на кабане",
+    "unitType": "Armored",
+    "uniqueTo": "Орки",
+    "replaces": "Cavalry",
+    "movement": 5,
+    "strength": 35,
+    "cost": 200,
+    "requiredTech": "Military Science",
+    "upgradesTo": "Landship",
+    "obsoleteTech": "Combustion",
+    "uniques": [
+      "Can move after attacking",
+      "+25% Strength vs Cities",
+      "Ignores terrain cost",
+      "+1 Movement in [Hill] tiles",
+      "+1 Movement in [Forest] tiles",
+      "+1 Movement in [Jungle] tiles",
+      "+15% Strength vs Melee units"
+    ],
+    "attackSound": "horse"
+  },
+  {
+    "name": "Боммер",
+    "unitType": "Siege",
+    "uniqueTo": "Орки",
+    "replaces": "Catapult",
+    "movement": 2,
+    "strength": 15,
+    "rangedStrength": 30,
+    "cost": 120,
+    "requiredTech": "Mathematics",
+    "upgradesTo": "Trebuchet",
+    "obsoleteTech": "Physics",
+    "uniques": [
+      "+50% Strength vs Cities",
+      "+30% Strength vs Land units",
+      "Can attack twice",
+      "No defensive terrain bonus"
+    ],
+    "attackSound": "throw"
+  },
+  {
+    "name": "Дефф Дредноут",
+    "unitType": "Armored",
+    "uniqueTo": "Орки",
+    "replaces": "Tank",
+    "movement": 3,
+    "strength": 65,
+    "cost": 340,
+    "requiredTech": "Radar",
+    "upgradesTo": "Modern Armor",
+    "obsoleteTech": "Advanced Ballistics",
+    "uniques": [
+      "+35% Strength vs Cities",
+      "+20% Strength when attacking",
+      "Can move after attacking",
+      "Heals 10 damage if it kills a unit",
+      "Ignores terrain cost"
+    ],
+    "attackSound": "tankshot"
+  },
+  {
     "name": "Скарраб-убийца",
     "unitType": "Melee",
     "uniqueTo": "Некроны",
@@ -904,6 +521,25 @@
     "attackSound": "metalhit"
   },
   {
+    "name": "Некрон-Лорд",
+    "unitType": "Melee",
+    "uniqueTo": "Некроны",
+    "replaces": "Musketman",
+    "movement": 2,
+    "strength": 38,
+    "cost": 220,
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "Rifleman",
+    "obsoleteTech": "Replaceable Parts",
+    "uniques": [
+      "+25% Strength when defending",
+      "Unit will heal 20 HP per turn",
+      "+20% Strength in [Desert] tiles",
+      "Can move after attacking"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
     "name": "Некрон-воин",
     "unitType": "Ranged",
     "uniqueTo": "Некроны",
@@ -913,7 +549,7 @@
     "rangedStrength": 24,
     "cost": 160,
     "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
+    "upgradesTo": "Gatling Gun",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Land units",
@@ -922,6 +558,47 @@
       "+15% Strength in [Desert] tiles"
     ],
     "attackSound": "arrow"
+  },
+  {
+    "name": "Локхуст",
+    "unitType": "Ranged",
+    "uniqueTo": "Некроны",
+    "replaces": "Crossbowman",
+    "movement": 3,
+    "strength": 28,
+    "rangedStrength": 38,
+    "cost": 290,
+    "requiredTech": "Steam Power",
+    "upgradesTo": "Gatling Gun",
+    "obsoleteTech": "Advanced Ballistics",
+    "uniques": [
+      "+25% Strength vs Land units",
+      "Can attack twice",
+      "Unit will heal 15 HP per turn",
+      "Ignores terrain cost",
+      "+15% Strength in [Desert] tiles"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Иммортил",
+    "unitType": "Ranged",
+    "uniqueTo": "Некроны",
+    "replaces": "Rifleman",
+    "movement": 2,
+    "strength": 30,
+    "rangedStrength": 42,
+    "cost": 300,
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "Infantry",
+    "obsoleteTech": "Plastics",
+    "uniques": [
+      "+30% Strength vs Land units",
+      "Can attack twice",
+      "Unit will heal 15 HP per turn",
+      "+20% Strength when defending"
+    ],
+    "attackSound": "machinegun"
   },
   {
     "name": "Тумулорн",
@@ -944,25 +621,46 @@
     "attackSound": "horse"
   },
   {
-    "name": "Боевой костюм Crisis",
-    "unitType": "Ranged",
-    "uniqueTo": "Тау",
-    "replaces": "Crossbowman",
+    "name": "Каноптек",
+    "unitType": "Armored",
+    "uniqueTo": "Некроны",
+    "replaces": "Tank",
     "movement": 3,
-    "strength": 22,
-    "rangedStrength": 28,
-    "cost": 180,
-    "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
-    "obsoleteTech": "Steam Power",
+    "strength": 75,
+    "cost": 400,
+    "requiredTech": "Radar",
+    "upgradesTo": "Modern Armor",
+    "obsoleteTech": "Advanced Ballistics",
     "uniques": [
-      "+25% Strength when attacking",
-      "Can attack twice",
-      "+1 Movement in [Plains] tiles",
-      "+1 Movement in [Grassland] tiles",
-      "+15% Strength vs Land units"
+      "+35% Strength when defending",
+      "Unit will heal 25 HP per turn",
+      "+20% Strength vs Armored units",
+      "Can move after attacking",
+      "Ignores terrain cost"
     ],
-    "attackSound": "arrow"
+    "attackSound": "tankshot"
+  },
+  {
+    "name": "Пирамидный Монолит",
+    "unitType": "Siege",
+    "uniqueTo": "Некроны",
+    "replaces": "Artillery",
+    "movement": 2,
+    "strength": 50,
+    "rangedStrength": 60,
+    "range": 3,
+    "cost": 380,
+    "requiredTech": "Dynamite",
+    "upgradesTo": "Rocket Artillery",
+    "obsoleteTech": "Rocketry",
+    "uniques": [
+      "+50% Strength vs Cities",
+      "+35% Strength vs Land units",
+      "Unit will heal 20 HP per turn",
+      "Can attack twice",
+      "+25% Strength when defending"
+    ],
+    "attackSound": "artillery"
   },
   {
     "name": "Огненный воин",
@@ -985,6 +683,108 @@
     "attackSound": "metalhit"
   },
   {
+    "name": "Боевой костюм Crisis",
+    "unitType": "Ranged",
+    "uniqueTo": "Тау",
+    "replaces": "Crossbowman",
+    "movement": 3,
+    "strength": 22,
+    "rangedStrength": 28,
+    "cost": 180,
+    "requiredTech": "Machinery",
+    "upgradesTo": "Gatling Gun",
+    "obsoleteTech": "Steam Power",
+    "uniques": [
+      "+25% Strength when attacking",
+      "Can attack twice",
+      "+1 Movement in [Plains] tiles",
+      "+1 Movement in [Grassland] tiles",
+      "+15% Strength vs Land units"
+    ],
+    "attackSound": "arrow"
+  },
+  {
+    "name": "Broadside",
+    "unitType": "Ranged",
+    "uniqueTo": "Тау",
+    "replaces": "Rifleman",
+    "movement": 2,
+    "strength": 35,
+    "rangedStrength": 55,
+    "cost": 340,
+    "requiredTech": "Advanced Ballistics",
+    "upgradesTo": "Infantry",
+    "obsoleteTech": "Mobile Tactics",
+    "uniques": [
+      "+35% Strength vs Land units",
+      "Can attack twice",
+      "+20% Strength vs Armored units",
+      "+15% Strength when defending"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Пирранья",
+    "unitType": "Armored",
+    "uniqueTo": "Тау",
+    "replaces": "Cavalry",
+    "movement": 5,
+    "strength": 32,
+    "rangedStrength": 38,
+    "cost": 220,
+    "requiredTech": "Military Science",
+    "upgradesTo": "Landship",
+    "obsoleteTech": "Combustion",
+    "uniques": [
+      "Can move after attacking",
+      "+25% Strength vs Land units",
+      "Ignores terrain cost",
+      "+2 Movement",
+      "Can attack twice"
+    ],
+    "attackSound": "horse"
+  },
+  {
+    "name": "Хаммерхед",
+    "unitType": "Armored",
+    "uniqueTo": "Тау",
+    "replaces": "Tank",
+    "movement": 4,
+    "strength": 60,
+    "rangedStrength": 70,
+    "cost": 360,
+    "requiredTech": "Radar",
+    "upgradesTo": "Modern Armor",
+    "obsoleteTech": "Advanced Ballistics",
+    "uniques": [
+      "+30% Strength vs Land units",
+      "+25% Strength when defending",
+      "Can move after attacking",
+      "Can attack twice"
+    ],
+    "attackSound": "tankshot"
+  },
+  {
+    "name": "AX39 Тайд Шарк",
+    "unitType": "Fighter",
+    "uniqueTo": "Тау",
+    "replaces": "Fighter",
+    "movement": 1,
+    "strength": 45,
+    "rangedStrength": 55,
+    "cost": 325,
+    "requiredTech": "Radar",
+    "upgradesTo": "Jet Fighter",
+    "obsoleteTech": "Lasers",
+    "uniques": [
+      "+30% Strength vs Bomber",
+      "+25% Strength vs Fighter",
+      "6 tiles in radius sight range",
+      "Can attack twice"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
     "name": "Патфайндер",
     "unitType": "Scout",
     "uniqueTo": "Тау",
@@ -1005,23 +805,23 @@
     "attackSound": "arrow"
   },
   {
-    "name": "Рейнджер",
-    "unitType": "Ranged",
-    "uniqueTo": "Эльдары",
-    "replaces": "Crossbowman",
+    "name": "Тау-Коммандо",
+    "unitType": "Scout",
+    "uniqueTo": "Тау",
+    "replaces": "Scout",
     "movement": 3,
-    "strength": 20,
-    "rangedStrength": 26,
-    "cost": 170,
-    "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
-    "obsoleteTech": "Steam Power",
+    "strength": 14,
+    "rangedStrength": 18,
+    "cost": 90,
+    "requiredTech": "Trapping",
+    "upgradesTo": "Archer",
+    "obsoleteTech": "Machinery",
     "uniques": [
-      "+30% Strength when attacking",
-      "Can attack twice",
-      "+2 Movement in [Forest] tiles",
-      "+2 Movement in [Jungle] tiles",
-      "Can see over obstacles"
+      "Can see over obstacles",
+      "Can see invisible units",
+      "+20% Strength when attacking",
+      "Ignores terrain cost",
+      "+1 Movement"
     ],
     "attackSound": "arrow"
   },
@@ -1046,6 +846,47 @@
     "attackSound": "metalhit"
   },
   {
+    "name": "Хара Квин",
+    "unitType": "Melee",
+    "uniqueTo": "Эльдары",
+    "replaces": "Musketman",
+    "movement": 3,
+    "strength": 34,
+    "cost": 190,
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "Rifleman",
+    "obsoleteTech": "Replaceable Parts",
+    "uniques": [
+      "+25% Strength when attacking",
+      "Can move after attacking",
+      "+2 Movement in [Forest] tiles",
+      "+2 Movement in [Jungle] tiles",
+      "Heals 10 damage if it kills a unit"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Рейнджер",
+    "unitType": "Ranged",
+    "uniqueTo": "Эльдары",
+    "replaces": "Crossbowman",
+    "movement": 3,
+    "strength": 20,
+    "rangedStrength": 26,
+    "cost": 170,
+    "requiredTech": "Machinery",
+    "upgradesTo": "Gatling Gun",
+    "obsoleteTech": "Steam Power",
+    "uniques": [
+      "+30% Strength when attacking",
+      "Can attack twice",
+      "+2 Movement in [Forest] tiles",
+      "+2 Movement in [Jungle] tiles",
+      "Can see over obstacles"
+    ],
+    "attackSound": "arrow"
+  },
+  {
     "name": "Тёмный Жнец",
     "unitType": "Armored",
     "uniqueTo": "Эльдары",
@@ -1064,6 +905,89 @@
       "Can see invisible units"
     ],
     "attackSound": "horse"
+  },
+  {
+    "name": "Призрачный Рыцарь",
+    "unitType": "Armored",
+    "uniqueTo": "Эльдары",
+    "replaces": "Cavalry",
+    "movement": 5,
+    "strength": 38,
+    "cost": 240,
+    "requiredTech": "Military Science",
+    "upgradesTo": "Landship",
+    "obsoleteTech": "Combustion",
+    "uniques": [
+      "Can move after attacking",
+      "+30% Strength vs Melee units",
+      "Ignores terrain cost",
+      "+2 Movement",
+      "Heals 10 damage if it kills a unit"
+    ],
+    "attackSound": "horse"
+  },
+  {
+    "name": "Вайпер",
+    "unitType": "Armored",
+    "uniqueTo": "Эльдары",
+    "replaces": "Landship",
+    "movement": 5,
+    "strength": 50,
+    "rangedStrength": 55,
+    "cost": 320,
+    "requiredTech": "Combustion",
+    "upgradesTo": "Tank",
+    "obsoleteTech": "Radar",
+    "uniques": [
+      "Can move after attacking",
+      "+25% Strength vs Land units",
+      "Ignores terrain cost",
+      "Can attack twice",
+      "+15% Strength when defending"
+    ],
+    "attackSound": "tankshot"
+  },
+  {
+    "name": "Фантом",
+    "unitType": "Armored",
+    "uniqueTo": "Эльдары",
+    "replaces": "Tank",
+    "movement": 5,
+    "strength": 55,
+    "rangedStrength": 60,
+    "cost": 350,
+    "requiredTech": "Radar",
+    "upgradesTo": "Modern Armor",
+    "obsoleteTech": "Advanced Ballistics",
+    "uniques": [
+      "+30% Strength when defending",
+      "Can move after attacking",
+      "Ignores terrain cost",
+      "+20% Strength vs Land units",
+      "Can attack twice"
+    ],
+    "attackSound": "tankshot"
+  },
+  {
+    "name": "Призрак",
+    "unitType": "Scout",
+    "uniqueTo": "Эльдары",
+    "replaces": "Scout",
+    "movement": 4,
+    "strength": 16,
+    "rangedStrength": 22,
+    "cost": 110,
+    "requiredTech": "Trapping",
+    "upgradesTo": "Archer",
+    "obsoleteTech": "Machinery",
+    "uniques": [
+      "Can see over obstacles",
+      "Can see invisible units",
+      "Invisible to others",
+      "+25% Strength when attacking",
+      "Ignores terrain cost"
+    ],
+    "attackSound": "arrow"
   },
   {
     "name": "Генокрад",
@@ -1086,6 +1010,64 @@
     "attackSound": "metalhit"
   },
   {
+    "name": "Хормгаунт",
+    "unitType": "Melee",
+    "uniqueTo": "Тираниды",
+    "replaces": "Warrior",
+    "movement": 2,
+    "strength": 10,
+    "cost": 30,
+    "upgradesTo": "Swordsman",
+    "obsoleteTech": "Iron Working",
+    "uniques": [
+      "+15% Strength when attacking",
+      "Heals 5 damage if it kills a unit",
+      "Can move after attacking",
+      "-50% Gold cost of building [Melee] units"
+    ],
+    "attackSound": "metalhit"
+  },
+  {
+    "name": "Рипер",
+    "unitType": "Melee",
+    "uniqueTo": "Тираниды",
+    "replaces": "Musketman",
+    "movement": 3,
+    "strength": 36,
+    "cost": 180,
+    "requiredTech": "Gunpowder",
+    "upgradesTo": "Rifleman",
+    "obsoleteTech": "Replaceable Parts",
+    "uniques": [
+      "+30% Strength when attacking",
+      "Heals 15 damage if it kills a unit",
+      "Can move after attacking",
+      "+20% Strength vs Wounded units",
+      "+1 Movement in [Jungle] tiles"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Тиранид Прайм",
+    "unitType": "Melee",
+    "uniqueTo": "Тираниды",
+    "replaces": "Rifleman",
+    "movement": 3,
+    "strength": 55,
+    "cost": 340,
+    "requiredTech": "Replaceable Parts",
+    "upgradesTo": "Infantry",
+    "obsoleteTech": "Plastics",
+    "uniques": [
+      "+35% Strength when attacking",
+      "+20% Strength when defending",
+      "Heals 20 damage if it kills a unit",
+      "Can move after attacking",
+      "+25% Strength vs Wounded units"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
     "name": "Воин-тиранид",
     "unitType": "Ranged",
     "uniqueTo": "Тираниды",
@@ -1095,7 +1077,7 @@
     "rangedStrength": 24,
     "cost": 140,
     "requiredTech": "Machinery",
-    "upgradesTo": "Crossbowman",
+    "upgradesTo": "Gatling Gun",
     "obsoleteTech": "Steam Power",
     "uniques": [
       "+20% Strength vs Land units",
@@ -1104,6 +1086,47 @@
       "Can attack twice"
     ],
     "attackSound": "arrow"
+  },
+  {
+    "name": "Малакей",
+    "unitType": "Ranged",
+    "uniqueTo": "Тираниды",
+    "replaces": "Rifleman",
+    "movement": 2,
+    "strength": 30,
+    "rangedStrength": 50,
+    "cost": 320,
+    "requiredTech": "Advanced Ballistics",
+    "upgradesTo": "Infantry",
+    "obsoleteTech": "Mobile Tactics",
+    "uniques": [
+      "+30% Strength vs Land units",
+      "Can attack twice",
+      "Heals 15 damage if it kills a unit",
+      "+20% Strength vs Wounded units",
+      "+15% Strength in [Jungle] tiles"
+    ],
+    "attackSound": "machinegun"
+  },
+  {
+    "name": "Равенер",
+    "unitType": "Armored",
+    "uniqueTo": "Тираниды",
+    "replaces": "Cavalry",
+    "movement": 5,
+    "strength": 38,
+    "cost": 230,
+    "requiredTech": "Military Science",
+    "upgradesTo": "Landship",
+    "obsoleteTech": "Combustion",
+    "uniques": [
+      "Can move after attacking",
+      "+30% Strength vs Melee units",
+      "Heals 15 damage if it kills a unit",
+      "Ignores terrain cost",
+      "+20% Strength vs Wounded units"
+    ],
+    "attackSound": "horse"
   },
   {
     "name": "Хищник",
