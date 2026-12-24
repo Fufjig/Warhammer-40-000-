@@ -1,0 +1,176 @@
+[
+  {
+    "name": "Стандартный Шаблон",
+    "row": 15,
+    "column": 9,
+    "cost": 200,
+    "prerequisites": ["Steel"],
+    "quote": "«Император защищает тех, кто несёт Его свет во тьму галактики.» — Кодекс Астартес",
+    "uniques": [
+      "+10% Strength for [Melee] units",
+      "+10% Production towards [Melee] units"
+    ]
+  },
+  {
+    "name": "Мануфакторные Миры",
+    "row": 20,
+    "column": 9,
+    "cost": 350,
+    "prerequisites": ["Industrialization"],
+    "quote": "«Миллиарды рабочих трудятся в бесконечных залах Мануфактумов, чтобы человечество могло вести вечную войну.»",
+    "uniques": [
+      "+2 Production from [Mine] tiles",
+      "+2 Production from [Quarry] tiles",
+      "+15% Production towards [Military] units"
+    ]
+  },
+  {
+    "name": "Зов Варпа",
+    "row": 15,
+    "column": 10,
+    "cost": 200,
+    "prerequisites": ["Philosophy"],
+    "quote": "«Кхорн дарует силу, Нургл — жизнь, Тзинч — знание, Слаанеш — экстаз. Выбери свой дар.»",
+    "uniques": [
+      "+15% Strength for [Melee] units",
+      "Double experience from combat"
+    ]
+  },
+  {
+    "name": "Демонические Машины",
+    "row": 22,
+    "column": 10,
+    "cost": 400,
+    "prerequisites": ["Replaceable Parts"],
+    "quote": "«Когда сталь и демоническая плоть сливаются воедино, рождается орудие разрушения, не знающее пощады.»",
+    "uniques": [
+      "+20% Strength for [Armored] units",
+      "+15% Strength vs Cities",
+      "+10% Production towards [Armored] units"
+    ]
+  },
+  {
+    "name": "Грубая Инженерия",
+    "row": 10,
+    "column": 9,
+    "cost": 150,
+    "prerequisites": ["Iron Working"],
+    "quote": "«ЕСЛИ ОНО СТРЕЛЯЕТ, БЬЁТ И ВЗРЫВАЕТСЯ — ОНО ХОРОШЕЕ! ВАААГХ!»",
+    "uniques": [
+      "-20% Gold cost of building [Military] units",
+      "+15% Strength for [Melee] units"
+    ]
+  },
+  {
+    "name": "Мегаслава-Технологии",
+    "row": 18,
+    "column": 9,
+    "cost": 300,
+    "prerequisites": ["Industrialization"],
+    "quote": "«ЧЕМ БОЛЬШЕ ПУШКА, ТЕМ ЛУЧШЕ! А ЕСЛИ ОНА ЕЩЁ И СТРЕЛЯЕТ — ВООБЩЕ КРАСОТА!»",
+    "uniques": [
+      "+25% Strength for [Siege] units",
+      "+20% Strength vs Cities",
+      "+15% Production towards [Siege] units"
+    ]
+  },
+  {
+    "name": "Некронские Протоколы",
+    "row": 8,
+    "column": 10,
+    "cost": 180,
+    "prerequisites": ["Writing"],
+    "quote": "«Мы спали миллионы лет. Теперь галактика снова наша. Младшие расы вернут нам то, что украли.»",
+    "uniques": [
+      "-20% Science cost of researching new technologies",
+      "+15% Strength in [Desert] tiles"
+    ]
+  },
+  {
+    "name": "Технологии Бесконечности",
+    "row": 25,
+    "column": 10,
+    "cost": 500,
+    "prerequisites": ["Plastics"],
+    "quote": "«Наши тела — бессмертные оболочки. Наши разумы — хранилища знаний эпохи, когда галактика была молода.»",
+    "uniques": [
+      "+25% Strength for all military units",
+      "+20% Science from all buildings"
+    ]
+  },
+  {
+    "name": "Высшее Благо",
+    "row": 12,
+    "column": 10,
+    "cost": 220,
+    "prerequisites": ["Machinery"],
+    "quote": "«Пять каст. Одна цель. Высшее Благо объединяет нас всех в стремлению к совершенству.»",
+    "uniques": [
+      "+15% Strength for [Ranged] units",
+      "+10% Happiness from all buildings",
+      "+15% Gold from Trade Routes"
+    ]
+  },
+  {
+    "name": "Рельсотронные Системы",
+    "row": 21,
+    "column": 10,
+    "cost": 380,
+    "prerequisites": ["Rifling"],
+    "quote": "«Наша технология превосходит всё, что знают младшие расы. Рельсотрон — это не оружие, это философия.»",
+    "uniques": [
+      "+25% Strength for [Ranged] units",
+      "+20% Strength vs Armored units",
+      "+15% Production towards [Ranged] units"
+    ]
+  },
+  {
+    "name": "Эльдарская Мудрость",
+    "row": 9,
+    "column": 10,
+    "cost": 160,
+    "prerequisites": ["Philosophy"],
+    "quote": "«Мы помним эпоху, когда звёзды были молоды. Наша мудрость — наше проклятие и наше спасение.»",
+    "uniques": [
+      "+15% Strength for all military units",
+      "+15% Culture from all buildings"
+    ]
+  },
+  {
+    "name": "Путь Мёртвых",
+    "row": 23,
+    "column": 10,
+    "cost": 420,
+    "prerequisites": ["Radar"],
+    "quote": "«Межизмерные тоннели позволяют нам перемещаться быстрее мысли. Души умерших хранят нас от Хаоса.»",
+    "uniques": [
+      "+25% Gold from Trade Routes",
+      "+20% Culture from Wonders",
+      "+1 Movement for [Scout] units"
+    ]
+  },
+  {
+    "name": "Эволюция Роя",
+    "row": 7,
+    "column": 10,
+    "cost": 140,
+    "prerequisites": ["Pottery"],
+    "quote": "«Мы не строим. Мы пожираем. Мы не учимся. Мы эволюционируем. Мы — идеальные хищники.»",
+    "uniques": [
+      "+25% Food from [Farm] tiles",
+      "+15% Strength for [Melee] units"
+    ]
+  },
+  {
+    "name": "Био-Инженерия Роя",
+    "row": 24,
+    "column": 10,
+    "cost": 450,
+    "prerequisites": ["Replaceable Parts"],
+    "quote": "«Каждая поглощённая биомасса — это новый воин. Каждая планета — это пища для Роя. Голод не знает предела.»",
+    "uniques": [
+      "+30% Strength for all military units",
+      "+25% Production towards [Military] units"
+    ]
+  }
+]
