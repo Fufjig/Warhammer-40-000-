@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Империум Человечества",
+    "leaderName": "Император Человечества",
+    "adjective": ["имперский", "имперская", "имперское"],
+    "startBias": ["Plains", "Hill"],
+    "color": [255, 215, 0],
+    "uniqueName": "Воля Императора",
+    "uniques": [
+      "+15% Strength for all military units",
+      "+2 Faith in capital",
+      "+10% Science from all Temples",
+      "+20% Strength for cities",
+      "-15% Gold cost of maintaining units"
+    ],
+    "uniqueUnit": "Космодесантник",
+    "uniqueBuilding": "Собор Святого Ипатия",
+    "civilopediaText": [
+      {"text": "Империум Человечества — величайшая и древнейшая империя галактики, объединяющая миллиарды миров под знаменем Императора, восседающего на Золотом Троне."},
+      {"text": "Его армии бесконечны: миллиарды солдат Имперской Гвардии, легионы Астартес, бесчисленные флоты. Вера в Императора — основа существования Империума."},
+      {"text": "Стиль игры: Универсальный. Сильная экономика, мощная армия, отличная защита."}
+    ]
+  },
+  {
+    "name": "Орды Хаоса",
+    "leaderName": "Аббадон Разоритель",
+    "adjective": ["хаоситский", "хаоситская", "хаоситское"],
+    "startBias": ["Desert", "Tundra"],
+    "color": [139, 0, 0],
+    "uniqueName": "Дар Тёмных Богов",
+    "uniques": [
+      "+20% Strength for all military units",
+      "+25% Strength vs cities",
+      "+30% Gold from pillaging",
+      "Units gain double experience from combat",
+      "-50% unhappiness from units"
+    ],
+    "uniqueUnit": "Берсерк Хаоса",
+    "uniqueBuilding": "Алтарь Тёмных Богов",
+    "civilopediaText": [
+      {"text": "Орды Хаоса — легионы падших воинов, поклоняющихся Четырём Тёмным Богам. Их сила растёт с каждой победой."},
+      {"text": "Стиль игры: Агрессивный раш. Грабёж и разрушение — основа экономики."}
+    ]
+  },
+  {
+    "name": "Орки",
+    "leaderName": "Варбосс Горбаг",
+    "adjective": ["орочий", "орочья", "орочье"],
+    "startBias": ["Plains", "Jungle"],
+    "color": [34, 139, 34],
+    "uniqueName": "ВАААГХ!",
+    "uniques": [
+      "-30% Gold cost of building [All] units",
+      "+50% Production when at war",
+      "No Unhappiness from units",
+      "+1 Movement for all units in Jungle",
+      "+20% Food from Hunting"
+    ],
+    "uniqueUnit": "Ноб",
+    "uniqueBuilding": "Кузня Босса",
+    "civilopediaText": [
+      {"text": "Орки — самая многочисленная раса галактики, живущая ради войны. Их технология примитивна, но их ярость и числа компенсируют это."},
+      {"text": "Стиль игры: Массовый раш. Дешёвые юниты, быстрое производство."}
+    ]
+  },
+  {
+    "name": "Некроны",
+    "leaderName": "Фараон Траззир",
+    "adjective": ["некронский", "некронская", "некронское"],
+    "startBias": ["Desert", "Hill"],
+    "color": [0, 128, 128],
+    "uniqueName": "Протоколы Пробуждения",
+    "uniques": [
+      "-25% Science cost of researching new technologies",
+      "+30% Strength in Desert",
+      "+15% Production from ancient ruins",
+      "All units heal 10 HP per turn",
+      "+20% Strength for all military units"
+    ],
+    "uniqueUnit": "Скарраб-убийца",
+    "uniqueBuilding": "Гробница Фараона",
+    "civilopediaText": [
+      {"text": "Некроны — древняя раса механических воинов, пробудившихся после миллионов лет сна."},
+      {"text": "Стиль игры: Поздняя игра, неубиваемая армия."}
+    ]
+  },
+  {
+    "name": "Тау",
+    "leaderName": "Верховный Эфирный Аун'эль",
+    "adjective": ["тау'ский", "тау'ская", "тау'ское"],
+    "startBias": ["Plains", "Coast"],
+    "color": [135, 206, 235],
+    "uniqueName": "Высшее Благо",
+    "uniques": [
+      "+20% Strength for ranged units",
+      "+15% Happiness from all buildings",
+      "+25% Gold from trade routes",
+      "New units start with +1 Experience",
+      "+10% Science in cities with 3+ population"
+    ],
+    "uniqueUnit": "Боевой костюм Crisis",
+    "uniqueBuilding": "Центр Координации",
+    "civilopediaText": [
+      {"text": "Тау — молодая раса, стремящаяся объединить галактику под знаменем Высшего Блага."},
+      {"text": "Стиль игры: Технологический, дальнобойный."}
+    ]
+  },
+  {
+    "name": "Эльдары",
+    "leaderName": "Фурсейт Ийнден",
+    "adjective": ["эльдарский", "эльдарская", "эльдарское"],
+    "startBias": ["Forest", "Hill"],
+    "color": [148, 0, 211],
+    "uniqueName": "Древняя Мудрость",
+    "uniques": [
+      "+2 Movement for all units",
+      "+30% Strength for all military units",
+      "+25% Culture from Wonders",
+      "+15% Gold from trade routes",
+      "-10% enemy critical chance"
+    ],
+    "uniqueUnit": "Рейнджер",
+    "uniqueBuilding": "Храм Иsha",
+    "civilopediaText": [
+      {"text": "Эльдары — древняя и вымирающая раса, обладающая невероятной скоростью и технологиями."},
+      {"text": "Стиль игры: Быстрый, манёвренный."}
+    ]
+  },
+  {
+    "name": "Тираниды",
+    "leaderName": "Теневая Душа",
+    "adjective": ["тиранидский", "тиранидская", "тиранидское"],
+    "startBias": ["Jungle", "Plains"],
+    "color": [128, 0, 128],
+    "uniqueName": "Пожиратель Миров",
+    "uniques": [
+      "+50% Food from all tiles",
+      "+25% Strength vs cities",
+      "+30% Production from killing units",
+      "-100% Gold cost of maintaining units",
+      "+15% growth rate in all cities"
+    ],
+    "uniqueUnit": "Генокрад",
+    "uniqueBuilding": "Улей-улей",
+    "civilopediaText": [
+      {"text": "Тираниды — биологическая угроза из-за пределов галактики. Они пожирают всё на своём пути."},
+      {"text": "Стиль игры: Пожиратель, экспансия."}
+    ]
+  }
+]
